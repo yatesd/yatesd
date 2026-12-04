@@ -27,4 +27,4 @@ AI readiness, automation, and EVs. Yes, I drive a Tesla.
 ## Connect
 
 - Website: [servren.com](https://www.servren.com)
-- X: [@DougeYates](https://x.com/DougeYates)
+- X: [@DougYates](https://x.com/DougYates)
